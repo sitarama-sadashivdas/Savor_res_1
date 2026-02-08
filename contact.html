@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservations | Savor</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Savor.</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="contact.html#reservation" class="btn-primary">Book Table</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </header>
+
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="grid-2">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p class="mb-2">Have a question or want to host a private event? Reach out to us.</p>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Culinary Ave, Food City, FC 90210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>reservations@savor-restaurant.com</p>
+                        </div>
+                    </div>
+                    
+                    <h3 class="mt-2">Opening Hours</h3>
+                    <ul class="hours-list">
+                        <li><span>Monday - Sunday:</span> 5:00 PM - 11:00 PM</li>
+                        <li><span>Happy Hour:</span> 5:00 PM - 7:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-form-wrapper" id="reservation">
+                    <div class="form-tabs">
+                        <button class="tab-btn active" data-tab="reservation-form">Make Reservation</button>
+                        <button class="tab-btn" data-tab="contact-form">Send Message</button>
+                    </div>
+
+                    <!-- Reservation Form -->
+                    <form id="reservationForm" class="active-form">
+                        <h3>Book a Table</h3>
+                        <div class="form-group">
+                            <label for="res-name">Name</label>
+                            <input type="text" id="res-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-email">Email</label>
+                            <input type="email" id="res-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-phone">Phone</label>
+                            <input type="tel" id="res-phone" name="phone" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-date">Date</label>
+                                <input type="date" id="res-date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-time">Time</label>
+                                <input type="time" id="res-time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-guests">Guests</label>
+                            <select id="res-guests" name="guests">
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6+">6+ People</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Confirm Booking</button>
+                    </form>
+
+                    <!-- Contact Form -->
+                    <form id="contactForm" class="hidden-form">
+                        <h3>Send a Message</h3>
+                        <div class="form-group">
+                            <label for="con-name">Name</label>
+                            <input type="text" id="con-name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="con-email">Email</label>
+                            <input type="email" id="con-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="con-subject">Subject</label>
+                            <input type="text" id="con-subject" name="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="con-message">Message</label>
+                            <textarea id="con-message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2023 Savor Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/form-validation.js"></script>
+</body>
+</html>

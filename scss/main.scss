@@ -1,0 +1,16 @@
+/* Example SCSS file for project completeness */
+$primary-color: #c0392b;
+$secondary-color: #2c3e50;
+$spacing-md: 1rem;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  @include flex-center;
+  background-color: $primary-color;
+  padding: $spacing-md;
+}
